@@ -8,7 +8,7 @@ You can then delete them, change them, create more weapons etc.
 ### How to add a Weapon
 To add a weapon you have to do 2 things:
 1. In the "names" section you write down the name you want the weapon to be
-1. Then we copy paste (simplest) one of the example weapons (so the entire block named after said weapon) and change the block-name (we don't want to create two P90s)
+1. Then we copy-paste (simplest) one of the example weapons (so the entire block named after said weapon) and change the block-name (we don't want to create two P90s)
 
 ### Configuration values:
 Let's go over the config-values:
