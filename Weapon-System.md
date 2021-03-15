@@ -28,4 +28,4 @@ Let's go over the config-values:
 * Rapid - True/False - Wether or not the weapon is automatic
 * Scope - True/False - Wether or not the weapon has a scope (left-click)
 * Sound - [SoundEffect](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) - Defines the sound a weapon will produce.
-* Bullet - String - Defines the Material-Type a weapon will look for as a bullet (only checks if said string is included in a Material -> "ARROW" also includes "TIPPED_ARROW")
+* Bullet - String - Defines the Material-Type a weapon will look for as ammo (only checks if said string is included in a Material -> "ARROW" also includes "TIPPED_ARROW")
