@@ -22,6 +22,7 @@ Let's go over the config-values:
 * additionalJumpSpread - Decimal - Defines the amount of spread which is added when the player is jumping
 * scopeSpread - Decimal - Factor for weapon accuracy when the player is scoped in (10 -> 10 times more accurate)
 * Damage - Decimal - Defines the damage dealt to the enemies
+* headshotDamage - Decimal - Defines the damage a headshot deals to the enemies
 * Knockback - Integer - Defines the knockback the target will experience
 * PierceLevel - 0-127 - Defines how many bodies the bullet can go through (1 -> Will go through up to one enemy and might hit someone behind them)
 * ProjectileCount - Integer - Defines how many bullets are fired per shot
