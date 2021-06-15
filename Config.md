@@ -1,4 +1,4 @@
-##Team Config
+##Team Config##
 | Config Value | Datatype | Description | Usage |
 | ---- | ---- | ---- | ---- |
 | Flag Must Be Home | Boolean | If true, enemy flag cannot be captured if your flag is out | example |
@@ -22,7 +22,7 @@
 | Drop Inventory | Boolean | If true, players will drop items on death | example |
 | Drop Near Border | Boolean | If true, players can drop items near the border\nUsually enabled to prevent duping | example |
 
-##War Config
+##War Config##
 | Config Value | Datatype | Description | Usage |
 | ---- | ---- | ---- | ---- |
 | Build in zones only | Boolean | Allow building in zones only | example |
@@ -39,7 +39,7 @@
 | TP warmup | Integer | Amount of seconds a player must wait after requesting a teleport | example |
 
 
-##Warzone Config
+##Warzone Config##
 | Config Value | Datatype | Description | Usage |
 | ---- | ---- | ---- | ---- |
 | Auto-Assign | Boolean | If true, distributes players across teams | example |
