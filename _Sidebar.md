@@ -4,5 +4,5 @@
     * [War-Config](https://github.com/Jakllp/war/wiki/Configs---War-Config)
     * [Warzone-Config](https://github.com/Jakllp/war/wiki/Configs---Warzone-Config)
     * [Team-Config](https://github.com/Jakllp/war/wiki/Configs---Team-Config)
-* [Weapon-System](https://github.com/Jakllp/war/wiki/Weapon-System)
+* [Weapon System](https://github.com/Jakllp/war/wiki/Weapon-System)
 * [Miscellaneous](https://github.com/Jakllp/war/wiki/Miscellaneous)
