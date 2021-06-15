@@ -20,7 +20,7 @@
 | resetonload | Boolean | If true, reset warzone when the server starts | none |
 | resetonunload | Boolean | If true, reset warzone when the server stops | none |
 | unbreakable | Boolean | If true, prevent block breaking | none |
-| gamemod | String | The gamemode that is played in | none |
+| gamemode | String | The gamemode that is played in | none |
 | joinmidbattle | Boolean | If true, players are allowed to join during a battle | none |
 | autojoin | Boolean | If true, bypass the zone lobby and auto-assign the player a team | none |
 | scoreboard | ScoreboardType | Type of scoreboard for this zone. Options: none, points, lifepool, top kills | none |
