@@ -1,4 +1,4 @@
 - Configs
-> - War-Config
-> - Warzone-Config
-> - Team-Config
+ - War-Config
+ - Warzone-Config
+ - Team-Config
