@@ -1,5 +1,5 @@
 ## War Config
-| Config Value | Datatype | Description | Additional |
+| Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | buildinzonesonly | Boolean | Allow building in zones only | none |
 | disablebuildmessage | Boolean | Silently prevent building outside zones | none |
