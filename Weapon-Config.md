@@ -10,7 +10,7 @@ To add a weapon you have to do 2 things:
 
 ## Configuration values:
 Let's go over the config-values:
-| Value | Possible values | Description | Notes |
+| Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | rate | Decimal | How many ticks need to pass between each shot | - |
 | power | Decimal | Changes the velocity and also bulletdrop | - |
