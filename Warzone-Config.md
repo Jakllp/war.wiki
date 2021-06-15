@@ -1,5 +1,5 @@
 ## Warzone Config
-| Config Value | Datatype | Description | Additional |
+| Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | autoassign | Boolean | If true, distributes players across teams | none |
 | blockheads | Boolean | If true, players are given a team-colored hat | none |
