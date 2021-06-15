@@ -1,5 +1,5 @@
 ## Team Config
-| Config Value | Datatype | Description | Additional |
+| Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | flagmustbehome | Boolean | If true, enemy flag cannot be captured if your flag is out | none |
 | flagreturn | FlagReturn | Defines where the flag must be returned to capture. Options: spawn, flag, or both | none |
