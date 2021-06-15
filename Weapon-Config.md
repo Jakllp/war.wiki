@@ -24,7 +24,7 @@ Let's go over the config-values:
 | Knockback | Integer | Defines the knockback the target will experience | - |
 | PierceLevel | 0-127 | Defines how many bodies the bullet can go through | 1 -> Will go through up to one enemy and might hit someone behind them |
 | ProjectileCount | Integer | Defines how many bullets are fired per shot | - |
-| Rapid | True/False | Wether or not the weapon is automatic - Only Bows/Crossbows can be NON-Automatic and work correctly | - |
-| Scope | True/False | Wether or not the weapon has a scope | Left-Click |
+| Rapid | Boolean | Wether or not the weapon is automatic - Only Bows/Crossbows can be NON-Automatic and work correctly | - |
+| Scope | Boolean | Wether or not the weapon has a scope | Left-Click |
 | Sound | [SoundEffect](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) | Defines the sound a weapon will produce | - |
 | Bullet | String | Defines the Material-Type a weapon will look for as ammo | only checks if said string is included in a Material -> "ARROW" also includes "TIPPED_ARROW"
