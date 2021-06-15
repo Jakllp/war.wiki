@@ -1,1 +1,0 @@
-We need better config shit
