@@ -1,5 +1,3 @@
-# On this page I will explain how to use the weapons.yml-configuration file and the systems limitations.
-
 ## Config
 When war does not find a weapons.yml, it will create one from scratch with 3 example weapons.
 
