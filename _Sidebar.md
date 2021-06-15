@@ -1,4 +1,5 @@
 * [Home](https://github.com/Jakllp/war/wiki/Home)
+* [Commands](https://github.com/Jakllp/war/wiki/Commands)
 * [Configs](https://github.com/Jakllp/war/wiki/Configs)
     * [War-Config](https://github.com/Jakllp/war/wiki/Configs---War-Config)
     * [Warzone-Config](https://github.com/Jakllp/war/wiki/Configs---Warzone-Config)
