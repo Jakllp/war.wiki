@@ -12,4 +12,4 @@
 | maxsize | Integer | Maximum volume of a warzone | none |
 | language | String | Preferred server language | none |
 | autojoin | String | Name of warzone to send players to upon join | none |
-| tpwarmu | Integer | Amount of seconds a player must wait after requesting a teleport | none |
+| tpwarmup | Integer | Amount of seconds a player must wait after requesting a teleport | none |
