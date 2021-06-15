@@ -31,4 +31,4 @@
 | enemynames | Boolean | If true, players can see enemy names | none |
 | cpradius | Integer | Defines the Capture-Point-Radius | none |
 | capturepointtime | Integer | Time, in seconds, required to gain control of a capture point | none |
-| preptim | Integer | Time, in seconds, before players are allowed to fight | none |
+| preptime | Integer | Time, in seconds, before players are allowed to fight | none |
