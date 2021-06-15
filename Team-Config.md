@@ -20,4 +20,4 @@
 | applypotion | String | Give players a potion effect after each death, Format: EFFECT;DURATION;STRENGTH | none |
 | ecoreward | Double | Give the winning team this much money, requires Vault plugin | none |
 | inventorydrop | Boolean | If true, players will drop items on death | none |
-| borderdro | Boolean | If true, players can drop items near the border. Usually enabled to prevent duping | none |
+| borderdrop | Boolean | If true, players can drop items near the border. Usually enabled to prevent duping | none |
