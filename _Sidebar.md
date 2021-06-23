@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/Jakllp/war/wiki/Getting-Started)
     * [Installation](https://github.com/Jakllp/war/wiki/Installation)
     * [Create a Warzone](https://github.com/Jakllp/war/wiki/Create-a-Warzone)
+    * [Customization](https://github.com/Jakllp/war/wiki/Customization)
 * [Commands](https://github.com/Jakllp/war/wiki/Commands)
 * [Configs](https://github.com/Jakllp/war/wiki/Configs)
     * [War-Config](https://github.com/Jakllp/war/wiki/War-Config)
