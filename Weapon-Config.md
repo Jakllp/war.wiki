@@ -2,7 +2,6 @@
 When war does not find a weapons.yml, it will create one from scratch with 3 example weapons.
 
 ## Configuration values:
-Let's go over the config-values:
 | Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | rate | Decimal | How many ticks need to pass between each shot | - |
