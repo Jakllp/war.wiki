@@ -1,4 +1,6 @@
 * [Home](https://github.com/Jakllp/war/wiki/Home)
+* [Getting Started](https://github.com/Jakllp/war/wiki/Getting-Started)
+    * [Installation](https://github.com/Jakllp/war/wiki/Installation)
 * [Commands](https://github.com/Jakllp/war/wiki/Commands)
 * [Configs](https://github.com/Jakllp/war/wiki/Configs)
     * [War-Config](https://github.com/Jakllp/war/wiki/War-Config)
