@@ -2,7 +2,7 @@
 | Config Value | Datatype | Description | Notes |
 | ---- | ---- | ---- | ---- |
 | flagmustbehome | Boolean | If true, enemy flag cannot be captured if your flag is out | none |
-| flagreturn | FlagReturn | Defines where the flag must be returned to capture. Options: spawn, flag, or both | none |
+| flagreturn | [FlagReturn](https://github.com/Jakllp/war/wiki/Enums#flagreturn) | Defines where the flag must be returned to capture. Options: spawn, flag, or both | none |
 | lifepool | Integer | Sets maximum team lives | none |
 | maxscore | Integer | Sets the point limit for when a team will win | none |
 | nohunger | Boolean | If true, player hunger will not decrease | none |
