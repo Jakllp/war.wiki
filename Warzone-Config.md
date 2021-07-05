@@ -7,6 +7,7 @@
 | disabled | Boolean | If true, prevent players from joining the zone | none |
 | friendlyfire | Boolean | If true, players are allowed to injure teammates | none |
 | glasswalls | Boolean | If true, use magic glass walls to keep players in/out of zones | none |
+| entryallow | Boolean | If true, players can enter the warzone's area without joining a team. Glasswalls still work and lock you out - this IS a feature, you can teleport players | none |
 | instabreak | Boolean | If true, players break blocks instantly. Useful for Spleef gamemodes | none |
 | minteams | Integer | Minimum number of active teams required to start the battle | none |
 | minplayers | Integer | Minimum number of players required per team to start the battle | none |
@@ -32,4 +33,7 @@
 | cpradius | Integer | Defines the Capture-Point-Radius | none |
 | cpstyle | [CPStyle](https://github.com/Jakllp/war/wiki/Enums#cpstyle) | Defines the Capture-Point-Style | none |
 | capturepointtime | Integer | Time, in seconds, required to gain control of a capture point | none |
+| disablecooldown | Boolean | Disables the attack cooldown when swinging a weapon | none |
+| swordblocking | Boolean | If true, players can block with just a sword, like in 1.8 | none |
+| rapiddamage | Boolean | Allows for rapid damage to the players (e.g. machine guns) | none |
 | preptime | Integer | Time, in seconds, before players are allowed to fight | none |
