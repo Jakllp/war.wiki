@@ -10,6 +10,15 @@
 | BIG | 5x5 Grid | Team-Colored Ring (2 blocks wide) with light block in the middle and a little structure in a corner |
 
 
+## FlagReturn
+
+| Value | Description | Notes |
+| ---- | ---- | ---- |
+| FLAG | Players can only bring the flag to their own spawn | none |
+| SPAWN | Players can only bring the flag to their spawn | none |
+| BOTH | Players can bring the flag to their spawn or their own flag | none |
+
+
 ## ScoreboardType
 
 | Value | Description | Notes |
