@@ -1,3 +1,15 @@
+## TeamSpawnStyle
+
+| Value | Description | Notes |
+| ---- | ---- | ---- |
+| INVISIBLE | No blocks, just a spawn | Same as NONE |
+| NONE | No blocks, just a spawn | Same as INVISIBLE |
+| MINIMAL | 1x1 | Just the light block |
+| SMALL | 3x3 Grid | Team-Colored Ring with light block in the middle |
+| FLAT | 5x5 Grid | Team-Colored Ring (2 blocks wide) with light block in the middle |
+| BIG | 5x5 Grid | Team-Colored Ring (2 blocks wide) with light block in the middle and a little structure in a corner |
+
+
 ## ScoreboardType
 
 | Value | Description | Notes |
