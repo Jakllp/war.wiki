@@ -23,12 +23,13 @@
 | gamemode | String | The gamemode that is played in | none |
 | joinmidbattle | Boolean | If true, players are allowed to join during a battle | none |
 | autojoin | Boolean | If true, bypass the zone lobby and auto-assign the player a team | none |
-| scoreboard | ScoreboardType | Type of scoreboard for this zone. Options: none, points, lifepool, top kills | none |
+| scoreboard | [ScoreboardType](https://github.com/Jakllp/war/wiki/Enums#scoreboardtype) | Type of scoreboard for this zone | none |
 | souphealing | Boolean | If true, allow players to heal by consuming soup | none |
 | allowender | Boolean | If true, ender chests are allowed. Ender chests are usually blocked to prevent item duplication | none |
 | resetblocks | Boolean | If true, reset warzone blocks each battle | none |
 | onlyresetchests | Boolean | If true, only chests will be reset | none |
 | enemynames | Boolean | If true, players can see enemy names | none |
 | cpradius | Integer | Defines the Capture-Point-Radius | none |
+| cpstyle | [CPStyle](https://github.com/Jakllp/war/wiki/Enums#cpstyle) | Defines the Capture-Point-Style | none |
 | capturepointtime | Integer | Time, in seconds, required to gain control of a capture point | none |
 | preptime | Integer | Time, in seconds, before players are allowed to fight | none |
