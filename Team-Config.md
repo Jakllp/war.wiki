@@ -9,7 +9,7 @@
 | playerloadoutasdefault | Boolean | If true, the default loadout will be the items the player brings into the zone | none |
 | respawntimer | Integer | Time, in seconds, required to wait after each death | none |
 | saturation | Integer | Set player saturation to this level after each death | none |
-| spawnstyle | TeamSpawnStyle | Sets the type spawn point. Options: small, big, flat, invisible | none |
+| spawnstyle | [TeamSpawnStyle](https://github.com/Jakllp/war/wiki/Enums#teamspawnstyle) | Sets the type spawn point. Options: small, big, flat, invisible | none |
 | teamsize | Integer | Maximum players that may play on a team | none |
 | teamdifference | Integer | Maximum player difference between teams | none |
 | permission | String | Only allow players with a certain permission to join a team | none |
