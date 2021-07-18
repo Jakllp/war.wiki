@@ -33,7 +33,7 @@
 | cpradius | Integer | Defines the Capture-Point-Radius | none |
 | cpstyle | [CPStyle](https://github.com/Jakllp/war/wiki/Enums#cpstyle) | Defines the Capture-Point-Style | none |
 | capturepointtime | Integer | Time, in seconds, required to gain control of a capture point | none |
-| disablecooldown | Boolean | Disables the attack cooldown when swinging a weapon | none |
-| swordblocking | Boolean | If true, players can block with just a sword, like in 1.8 | none |
-| rapiddamage | Boolean | Allows for rapid damage to the players (e.g. machine guns) | Will also cause environmental damage to be rapid |
+| disablecooldown | Boolean | Disables the attack cooldown when swinging a weapon | Combine it with swordblocking for 1.8-PvP - Should not be used in combination with rapiddamage |
+| swordblocking | Boolean | If true, players can block with just a sword, like in 1.8 | Combine it with disablecooldown for 1.8-PvP|
+| rapiddamage | Boolean | Allows for rapid damage to the players (e.g. machine guns) | Will also cause environmental damage to be rapid - Should not be used in combination with disablecooldown |
 | preptime | Integer | Time, in seconds, before players are allowed to fight | none |
