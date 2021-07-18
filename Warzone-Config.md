@@ -35,5 +35,5 @@
 | capturepointtime | Integer | Time, in seconds, required to gain control of a capture point | none |
 | disablecooldown | Boolean | Disables the attack cooldown when swinging a weapon | none |
 | swordblocking | Boolean | If true, players can block with just a sword, like in 1.8 | none |
-| rapiddamage | Boolean | Allows for rapid damage to the players (e.g. machine guns) | none |
+| rapiddamage | Boolean | Allows for rapid damage to the players (e.g. machine guns) | Will also cause environmental damage to be rapid |
 | preptime | Integer | Time, in seconds, before players are allowed to fight | none |
